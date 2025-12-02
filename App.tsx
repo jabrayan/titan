@@ -1,5 +1,3 @@
-
-
 import React, { useState, useEffect } from 'react';
 import { 
   Terminal,
@@ -134,7 +132,7 @@ const App: React.FC = () => {
            id: Math.random().toString(),
            timestamp: new Date().toISOString(),
            level: (autoMode ? 'SUCCESS' : 'WARN') as SystemLog['level'],
-           module: 'TITAN_IA_PREDICT',
+           module: 'TITAN_IA_PREDICT' as SystemLog['module'],
            message: logMsg
         }, ...prev].slice(0,50));
       }
