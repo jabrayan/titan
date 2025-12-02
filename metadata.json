@@ -1,0 +1,5 @@
+{
+  "name": "NOC TITAN_iNSTALL",
+  "description": "Sistema autônomo de orquestração de tráfego BGP com IA local baseada em Ollama. Monitoramento de PTTs e Trânsito IP.",
+  "requestFramePermissions": []
+}
